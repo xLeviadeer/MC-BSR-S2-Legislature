@@ -39,7 +39,7 @@ A **Property Co-Owner** is not allowed to abandon a newly leased **Co-Owned Prop
 #### ⟬o⟭ Right to Trade Land 
 A **Property Co-Owner** is allowed to trade their [[Land]] block with the approval of the [[City Manager]].
 #### Request City Resources
-A **Property Co-Owner** is allowed to request resources from the [[City]] in order to assist in the operation or construction of their **Co-Owned Property**. The [[City]] is allowed to deny these requests assuming it does not violate [[Jurisdiction]] or [[City#Rules|City Rules]].
+A **Property Co-Owner** is allowed to request resources from the [[City]] in order to assist in the operation or construction of their **Co-Owned Property**. The [[City]] is allowed to deny these requests assuming that denying does not cause the [[City]] to violate [[Jurisdiction]] or [[City#Rules|City Rules]].
 #### Property Accessibility
 A [[City]] is required to provide an accessible path to any given **Co-Owned Property** within the [[City]]. A [[City]] may *not* trap [[Citizen|Citizens]] or make it difficult for [[Citizen|Citizens]] to enter or leave their **Co-Owned Property**. This includes creating [[Property]] restrictions which would cause [[Citizen|Citizens]] to only be able to proceed by accepting some type of [[Contracts|Contract]], [[Fines|Fine]] or other negative effect.
 

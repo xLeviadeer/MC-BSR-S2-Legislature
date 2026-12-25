@@ -6,7 +6,7 @@ An **Alien** is an individual whose [[Government#Request for or Issuing of a Pri
 
 ---
 ## Topographic Compliance With Jurisdiction
-**Aliens** are subject to all [[Jurisdiction]] when they enter [[Land#Jurisdictional Land|Jurisdictional Land]] however they do not have [[Citizen#Citizen Rights|Citizen Rights]] and are not bound by [[Citizen#Citizen Rules|Citizen Rules]]. It is considered a [[#Crime Law for Aliens|Crime]] for **Aliens** to break any of the following rules.
+**Aliens** are subject to all [[Jurisdiction]] when they enter [[Land#Jurisdictional Land|Jurisdictional Land]] within 2000 block square radius of the [[Land#The Build Square|The Build Square]]. However they do not have [[Citizen#Citizen Rights|Citizen Rights]] and are not bound by [[Citizen#Citizen Rules|Citizen Rules]]. It is considered a [[#Crime Law for Aliens|Crime]] for **Aliens** to break any of the following rules.
 #### Non-Secrecy of Entry and Denial of Entry
 For each instance of an **Alien** entering [[Land#Jurisdictional Land|Jurisdictional Land]] they must announce their entry in a way which all [[Citizen|Citizens]] can see. 
 
