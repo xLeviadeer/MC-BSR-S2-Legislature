@@ -78,36 +78,69 @@ All [[Land#Hard Land|Hard Land]] which is not **Private Property** or **Shared P
 **Killing**[^1] is not allowed.
 #### Damaging
 **Damaging**[^2] is not allowed. 
+## Restricted Property Jurisdiction
+#### Modification
+**Modification** of **Restricted Property** must be provisioned by the [[Government]].
+#### Trespassing 
+Players cannot trespass on [[Property#Restricted Property|Restricted Property]]. A standard trespassing [[Fines|Fine]] for [[Property#Restricted Property|Restricted Property]] has a value of 500 or less Diamonds. Larger values must be ⧼non-self⧽ approved via a [[Governmental Meetings|Governmental Meeting]]. An [[Elected Officials#Elected Official|Elected Official]] may grant authorization to enter **Restricted Property**.
+#### Killing
+**Killing**[^1] may be permitted on a case-by-case basis by [[Elected Officials]].
+#### Damaging
+**Damaging**[^2] may be permitted on a case-by-case basis by [[Elected Officials]].
+#### Flying Above Property
+Flying above [[Property#Restricted Property|Restricted Property]] is *not* allowed. Severe [[Crime#Criminal Punishments|Criminal Punishments]] may be dealt as a result of entering [[Property#Restricted Property|Restricted Property]] without authorization.
+## Provisioned Property
+#### Modification
+**Modification** of **Provisioned Property** must be provisioned by the [[Property Owner]].
+#### Trespassing
+All **Provisioned Property** is considered [[Property#Publicized (Portions of) Private Property|Publicized Private Propery]] and hence **Trespassing** is not valid. A [[Property Owner]] may *not* mark their **Provisioned Property** as non-publicized╌it is considered a [[Crime]] to do so.
+#### Purchasing
+A [[Property Owner]] may [[Purchasing Land|purchase]] their **Provisioned Land** for free, but start owing [[Taxes]] on the [[Land]] they  [[Purchasing Land|purchase]]. [[Purchasing Land|Purchased]] [[Land]] becomes [[Property#Private Property|Private Property]], [[Property#Shared Private Property|Shared Private Property]] or [[Property#Owned Property|Owned Property]].
+#### Killing
+**Killing**[^1] is not allowed.
+#### Damaging
+**Damaging**[^2] is not allowed. 
 
 ---
 ## Shared Private Property Jurisdiction
 #### Modification
 **Modification** of **Shared Private Property** must be provisioned by the [[Property Owner]].
 #### Trespassing
-Players cannot trespass on [[Property#Private Property|Private Property]].
+Players cannot trespass on [[Property#Private Property|Private Property]]. A standard trespassing [[Fines|Fine]] has a value of 20 or less Diamonds. Larger values must be ⧼non-self⧽ approved by an [[Elected Officials#Elected Official|Elected Official]].  
 #### Killing
 The ability to **Kill**[^1] is to be determined by the [[Property Owner]]. The [[Property#Shared Private Property|Shared Private Property]] must follow the proper [[Signage#Signage Requirements|Signage Requirements]] or else **Killing**[^1] is assumed to not be allowed. This rule is only invalid if a [[Property Owner]] is [[Property Owner#Right to Kill while Trespassing Personal Private Property|killing a player for trespassing]].
 #### Damaging
 The ability to **Damage**[^2] is to be determined by the [[Property Owner]]. The [[Property#Shared Private Property|Shared Private Property]] must follow the proper [[Signage#Signage Requirements|Signage Requirements]] or else **Damaging**[^2] is assumed to not be allowed. This rule is only invalid if a [[Property Owner]] is [[Property Owner#Right to Kill while Trespassing Personal Private Property|killing a player for trespassing]].
-#### Publicized Private Property
-**Publicized Private Property** may be abstracted shaped as long as it is obvious where it begins and ends. This can be done via:
-- Following the rules of [[Signage#Private and Shared Private Property Valid Signage Locations|Private and Shared Private Property Valid Signage Locations]] for the publicized portion and including [[Signage#Publicized Private Property Signage|Publicized Private Property Signage]].
-- Providing no signage regarding [[Property#Private Property|Private Property]] meaning that the portion of [[Property]] must be public.
 #### Flying Above Property
 Flying above [[Property#Shared Private Property|Shared Private Property]] is allowed as long as it's not purposefully bothersome, being used to spy, or otherwise damage or frame Players within or owning the [[Property]].
+## Sub-Leased Property Jurisdiction
+#### Modification
+**Modification** of **Sub-Leased Property** may be subject the ruling of the [[Property Owner]] who owners the parent [[Property#Shared Private Property|Shared Private Property]]. By default, **Modification** is allowed by the sub-leaser.
+#### Trespassing
+Players other than the sub-leaser may not enter the **Sub-Leased Property** without prior contractual agreement or [[Crime#Criminal Punishments|criminal based]] entry. It is considered **Trespassing** of the sub-leaser's [[Property]] to not oblige with these rules.
+#### Killing 
+The ability to **Damage**[^1] is determined by the [[Property Owner]] who owns the parent [[Property#Shared Private Property|Shared Private Property]]. By default, **Damaging** follows the rules of the parent [[Property]] if not explicitly stated.
+#### Damaging
+The ability to **Kill**[^2] is determined by the [[Property Owner]] who owns the parent [[Property#Shared Private Property|Shared Private Property]]. By default, **Killing** follows the rules of the parent [[Property]] if not explicitly stated.
+#### Flying Above Property
+Flying above [[Property#Sub-Leased Property|Sub-Leased Property]] is allowed as long as it's not purposefully bothersome, being used to spy, or otherwise damage or frame Players within or owning the [[Property]].
 
 ---
 ## Private Property Jurisdiction
 #### Modification
 **Modification** of **Private Property** must be provisioned by the [[Property Owner]].
 #### Trespassing
-Players cannot trespass on [[Property#Private Property|Private Property]].
+Players cannot trespass on [[Property#Private Property|Private Property]]. A standard trespassing [[Fines|Fine]] has a value of 20 or less Diamonds. Larger values must be ⧼non-self⧽ approved by an [[Elected Officials#Elected Official|Elected Official]].  
 #### Killing
 The ability to **Kill**[^1] is to be determined by the [[Property Owner]]. The [[Property#Private Property|Private Property]] must follow the proper [[Signage#Signage Requirements|Signage Requirements]] or else **Killing**[^1] is assumed to not be allowed. This rule is only invalid if a [[Property Owner]] is [[Property Owner#Right to Kill while Trespassing Personal Private Property|killing a player for trespassing]].
 #### Damaging
 The ability to **Damage**[^2] is to be determined by the [[Property Owner]]. The [[Property#Private Property|Private Property]] must follow the proper [[Signage#Signage Requirements|Signage Requirements]] or else **Damaging**[^2] is assumed to not be allowed. This rule is only invalid if a [[Property Owner]] is [[Property Owner#Right to Kill while Trespassing Personal Private Property|killing a player for trespassing]].
 #### Flying Above Property
 Flying above [[Property#Private Property|Private Property]] is allowed as long as it's not purposefully bothersome, being used to spy, or otherwise damage or frame Players within or owning the [[Property]].
+#### Publicized Private Property
+**Publicized Private Property** may be abstracted shaped as long as it is obvious where it begins and ends. This can be done via:
+- Following the rules of [[Signage#Private and Shared Private Property Valid Signage Locations|Private and Shared Private Property Valid Signage Locations]] for the publicized portion and including [[Signage#Publicized Private Property Signage|Publicized Private Property Signage]].
+- Providing no signage regarding [[Property#Private Property|Private Property]] meaning that the portion of [[Property]] must be public.
 
 ---
 ## Unowned Property Jurisdiction
@@ -128,4 +161,4 @@ Flying above [[Property#Private Property|Private Property]] is allowed as long a
 **Damaging**[^2] is allowed.
 
 [^1]: **Killing** is the act of a Player killing another Player,
-[^2]: **Damaging** is the act of a Player harming another Player. This counts setting up a system to indirectly harm another Player such as a dispenser hitting a Player with arrows or luring a mob to kill a Player.
+[^2]: **Damaging** is the act of a Player harming another Player. This also includes setting up a system to indirectly harm another Player such as a dispenser hitting a Player with arrows or luring a mob to kill a Player.
