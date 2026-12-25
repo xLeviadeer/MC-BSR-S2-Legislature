@@ -36,7 +36,8 @@ To calculate **Taxes** a [[Citizen]] should:
 3. Calculate the [[#Default Tax Amount]].
 4. Apply the [[#Circumstantial Tax Value]] to their [[#Default Tax Amount]].
 5. If there are any [[#Tax Exemptions]] they should be applied before [[Crime#Tax Increase|Tax Increases]].
-6. If there are any [[Crime#Tax Increase|Tax Increases]] they should be applied after everything else.
+6. If there are any [[Crime#Tax Increase|Tax Increases]] they should be applied before [[#Rule of Rest]]
+7. If the [[#Rule of Rest]] applies for this period, it should be applied after everything else. 
 
 What this means is that:
 - Taxes mainly get larger as the size of a [[Citizen]]'s [[Property#Private Property|Private Property]], [[Property#Shared Private Property|Shared Private Property]] or [[Property#Owned Property|Owned Property]] gets larger *without considering height*.
@@ -72,7 +73,7 @@ If a [[Citizen]] is not a [[Property Owner]] and also doesn't own at least 27 st
 The equation below describes how to tax [[Citizen|Citizens]] with different types of [[Property|Properties]]. 
 Generally speaking:
 - [[Property#Private Property|Private Property]] [[Property Owner|Owners]] owe the default tax value
-- [[Property#Shared Private Property|Shared Private Property]] [[Property Owner|Owners]] owe extra tax based on the number of members who have resided (slept, stored, or used as their [[Government#Request for or Issuing of a Primary Residence|primary residence]]) in their [[Property#Shared Private Property|Shared Private Property]].
+- [[Property#Shared Private Property|Shared Private Property]] [[Property Owner|Owners]] owe extra tax based on the number of members who have resided (slept, stored, or used as their [[Government#Request for or Issuing of a Primary Residence|primary residence]]) in their [[Property#Shared Private Property|Shared Private Property]] during this [[Taxes#Tax Period|Tax Period]].
 - [[Property#Owned Property|Owned Property]] [[Property Owner|Owners]] owe 130% the taxes of a [[Property#Private Property|Private Property]] [[Property Owner|Owner]]. 
 > [!math]
 > $$
@@ -81,12 +82,12 @@ Generally speaking:
 > & \text{where incentives have already been applied.} \\
 > \\
 > & \text{Let } R = [r_1, r_2, ..., r_n] \text{ be a list which represents the number of residents which have resided in} \\ 
-> & \text{each Shared Private Property a Citizen owns.} \\
+> & \text{each Shared Private Property a Citizen owns this Tax Period.} \\
 > & \text{If a Property isn't a Shared Private Property, the value of r should be a default value, 0.} \\
 > \\
 > & \text{Let }f(p, r) = \begin{cases}
 > 	\frac{p}{200}, & \text{if Property is a Private Property} \\
-> 	\frac{p}{200} * (1 + \frac{r}{10}), & \text{if Property is a Shared Private Property} \\
+> 	\frac{p}{200} * (1 + \frac{r - 1}{10}), & \text{if Property is a Shared Private Property} \\
 > 	\frac{p}{100}, & \text{if Property is an Owned Property} \\
 > \end{cases} \\
 > & \text{describe the operation to be performed on a Citizen's Property} \\
@@ -104,7 +105,7 @@ The **Circumstantial Tax Value** is a value which modifies the [[#Default Tax Am
 > & \text{Let } c \text{ be the Circumstantial Tax Value} \\
 > & \text{Let } d \text{ be the Default Tax Amount} \\
 > \\
-> & \text{Let } t = \lceil (c + 1) * d \rceil \text{ be the total tax amount} 
+> & \text{Let } t = (c + 1) * d \text{ be the total tax amount} 
 > \end{align*} $$
 
 ---
@@ -161,4 +162,12 @@ The **Private Property over Owned Property Incentive** aims to incentivize [[Cit
 
 [[Property#Owned Property|Owned Property]] gets a 30% increase in **Taxes**. 
 $$ u \cup \{0.30\} $$
-
+## Rule of Rest
+Each time sleep is agreed upon and sleep is executed in the [[World]] an accruing 5% reduction in final **Taxes** paid is awarded for all [[Citizen|Citizens]]. For each [[#Tax Period]], the reduction is calculated as ⌄
+> [!math]
+> $$ \begin{align*} 
+> & \text{Let } t \text{ be the total tax amount} \\
+> & \text{Let } s \text{ be the number of days slept during this Tax Period} \\ 
+> & \\
+> & \text{Let } f = \lceil t * (1 - (0.05 * s)) \rceil \text{ be the final tax amount}
+> \end{align*} $$
