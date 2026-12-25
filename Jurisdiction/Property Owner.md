@@ -9,8 +9,8 @@ A **Property Owner** or Owned Property Owner is an individual who owns a [[Prope
 A **Personal Property Rule** is defined as a rule which can be changed or have it's status determined by the **Property Owner** for a [[Property#Private Property|Private Property]].
 Generally, **Personal Property Rules** are used for [[Property#Shared Private Property|Shared Private Property]] but they may also be included in [[Property#Private Property|Private Property]].
 **Personal Property Rules** must be included as part of [[Signage]] in a [[Signage#Valid Signage Locations|Valid Signage Location]] or documented in an accessible and obvious location for members of the [[Property#Shared Private Property|Shared Private Property]]. 
-**Personal Property Rules** do not perpetrate to [[Property#Publicized (Portions of) Private Property|Publicized (Portions of) Private Property]].
-The **Property Owner** can set a select punishment for breaking these rules but any given punishment cannot exceed the abilities of the [[Property#Private Property|Private Property]] owner or attempt to govern (no [[Crime#Criminal Punishments|Criminal Punishments]] other than [[Fines]]) individuals on a personal basis. It is considered a [[Crime]] to do so.
+**Personal Property Rules** do not perpetrate to [[Property#Publicized (Portions of) Private Property|Publicized (Portions of) Private Property]] if the player could not have reasonably read the rules without breaking them.
+The **Property Owner** can set a select punishment for breaking these rules but any given punishment cannot exceed the abilities of the [[Property#Private Property|Private Property]] owner or attempt to govern (no [[Crime#Criminal Punishments|Criminal Punishments]] other than [[Fines]]) individuals on a personal basis. It is considered a [[Crime]] to do so. [[Fines]] larger than 
 > [!example]
 > - A **Property Owner** *could* set a rule that, if broken, users are fined 8 Diamonds to the **Property Owner**.
 > - A **Property Owner** *could not* set a rule that, if broken, users are imprisoned.
@@ -37,27 +37,18 @@ A [[Mailboxes|Mailbox]] may be constructed in [[Property#Public Property|Public 
 In the case that the [[Property]] is a [[Property#Shared Private Property|Shared Private Property]] where the [[Mailboxes]] of each member are not directly accessible without breaking [[Property]] regulations then there must be at least one [[Property#Public Property|public]] [[Mailboxes|Mailbox]] which is accessible without breaking [[Property]] regulations.
 #### Imitative Signage
 A **Property Owner** may not construct [[Signage]] which imitates proper [[Signage]], falsely labels [[Property#Private Property|Private Property]], [[Property#Shared Private Property|Shared Private Property]] or [[Property#Owned Property|Owned Property]], or intends to confuse players about the legitimacy of proper [[Signage]].
-#### Rent Limitations
-A **Property Owner** who choses to require members of their [[Property#Shared Private Property|Shared Private Property]] to pay rent must not charge a rent higher than a value 3x that of the member's *tax contribution*.
+#### Maximum Charge Amount
+A **Property Owner** cannot [[Fines|Fine]] or charge someone on their [[Property]] more than 5 times the [[Property]]'s [[Taxes#Default Tax Amount|Default Tax Amount]] or 50 (whichever is smaller) without (non-self-approved) [[Elected Officials#Elected Official|Elected Official]] approval. A **Property Owner** cannot issue multiple [[Fines]] or charges to get around this restriction. However, if a larger value was [[Contracts|contractually]] agreed upon, approval is not required.
 
-A member's *tax contribution* is calculated as follows, using [[Property#Property Metric|Property Metrics]].
-> [!math]
-> $$ \begin{align*} \\
-> & \text{Let } p \text{ be the Property Metric of the Shared Private Property that the member resides in.} \\
-> & \text{Let } n \text{ be the number of residents who reside on this Property.} \\
-> & \text{Let } v = \lfloor 3\frac{p}{n} \rfloor \text{ be the maximum value a fine from the Property Owner} \\
-> & \text{can Fine their members for.} \\
-> \end{align*} $$
+A **Property Owner** cannot increase or incur charges or otherwise punish members of their [[Property#Shared Private Property|Shared Private Property]] as a result of being issued a [[Crime#Criminal Punishments|Criminal Punishment]] from a member of their [[Property#Shared Private Property|Shared Private Property]].
 
-The **Property Owner** cannot issue multiple [[Fines]] to get around this restriction.
-
-The **Property Owner** also cannot increase rent or punish members of their [[Property#Shared Private Property|Shared Private Property]] as a result of being issued a [[Crime#Criminal Punishments|Criminal Punishment]] from a member of their [[Property#Shared Private Property|Shared Private Property]].
+Common ⸉rent⸉ is included as a form of ⸉charge⸉.
 #### Market Control
 A **Property Owner** cannot increase the market price of an item if it is an [[Government#Requests for Expensive Assets|expensive asset]] which they sell to the [[Government]] unless the [[Government]] approves of the price increase with a [[Governmental Meetings|Governmental Meeting]]. 
 
 The [[Government]] has the right to force participation of a **Property Owner** with the [[Government#Requests for Expensive Assets|request system for expensive assets]] if the **Property Owner** holds a monopoly on a resources or is involved in a oligopoly on the resource. If the **Property Owner** doesn't comply it's considered a [[Crime]]. 
 
-The [[Treasure#Treasurer|Treasurer]] can force the **Property Owner** to lower the market price of their [[Government#Requests for Expensive Assets|expensive asset]] by 20% once each [[Election|electoral period]].
+The [[Treasure#Treasurer|Treasurer]] can force the **Property Owner** to lower the market price of their [[Government#Requests for Expensive Assets|expensive asset]] by 20% once each [[Election|electoral period]] if the **Property Owner** holds a monopoly or oligopoly and other **Property Owners** with close prices are also forced to reduce.
 #### Demolition
 A [[Property]] may be requested to be demolished 𝓇 repossessed by the [[Government]] via a vote in an [[Governmental Meetings|Governmental Meeting]]. Adequate compensation may be offered for the demolition of a [[Property]]. 
 
@@ -68,7 +59,7 @@ However, demolition cannot be forced by the [[Government]] unless a [[Property O
 ---
 ## Property Owner Rights
 #### Right to Submit Fines for Trespassing Personal Private Property
-**Property Owners** have the right to submit a [[Fines|Fine]] on other players who trespass on their [[Property#Private Property|Private Property]]. The [[Fines|Fine]] must be submitted *after* the trespassing has completed.
+**Property Owners** have the right to submit a [[Fines|Fine]] or [[Crime]] report on other players who trespass on their [[Property#Private Property|Private Property]]. The [[Fines|Fine]] or [[Crime]] report must be submitted *after* the trespassing has completed.
 *If the property owner has not set up [[Signage#Signage Requirements|proper signage]] then this right is no longer valid*
 *This rule is not valid if the property is an [[Property#Owned Property|Owned Property]]*
 #### Right to Kill while Trespassing Personal Private Property
@@ -88,9 +79,9 @@ However, demolition cannot be forced by the [[Government]] unless a [[Property O
 #### Right to Provision Property Work
 **Property Owners** are allowed to provision other [[Citizen|Citizens]] to work on their [[Property#Private Property|Private Property]]. In this case the **Property Owner** can allow the working [[Citizen]] to enter without asking for entry permission for the term of construction.
 #### Right to Ignore Personal Property Rules
-A **Property Owner** may ignore [[#Personal Property Rules]] that they have set on their own [[Property]] while inside of it and cannot be [[Fines|Fined]] or punished regarding this matter.
+A **Property Owner** may ignore [[#Personal Property Rules]] that they have set on their own [[Property]] while inside of it and cannot be [[Fines|Fined]] or punished regarding this matter. If the **Property Owner** explicitly states—in their rules—that they may not ignore rules then this rule is not valid.
 *This rule is not valid if the property is an [[Property#Owned Property|Owned Property]]*
 #### Right to Request a Private Nether Highway Extension
-A **Property Owner** has the right to request a [[Nether Highways#Private Nether Tunnel Extensions|Private Nether Tunnel Extension]]. Submitting continuous request which continually receive denial is considered a [[Crime]].
+A **Property Owner** has the right to request a [[Nether Highways#Private Nether Tunnel Extensions|Private Nether Tunnel Extension]]. Submitting continuous request which continually receives denial more than 5 times consecutively is considered a [[Crime]].
 #### Right to Abandon Property
 A **Property Owner** has the right to abandon their [[Property]] at any point as long as it's not a [[Property#Shared Private Property|Shared Private Property]] which requires the approval of a majority of members of the [[Property]]. An abandoned [[Property]] moves into the possession of the [[Government]] which must give 2 [[Taxes#Tax Period|Tax Periods]] before claiming all assets of the [[Land]] after which the [[Property]] becomes a [[Property#Public Property|Public Property]].
