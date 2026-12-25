@@ -59,16 +59,16 @@ Text:
 * TRASH CAN
 * validated by ‹[[Elected Officials#Elected Official|Elected Official]] name›
 * 
-#### (Shared) Private Property Killing Signage
-**Important**: If **(Shared) Private Property Killing Signage** is present, then [[#(Shared) Private Property Damaging Signage]] is not required.
+#### Property Killing Signage
+**Important**: If **Property Killing Signage** is present, then [[#Property Damaging Signage]] is not required.
 Dye Color: Blue
 Glowing: Yes
 Information Type: Property
 Text:
 - NOTICE
 - killing status
-- \<allowed\NOT allowed\>
-#### (Shared) Private Property Damaging Signage
+- \<allowed\NOT allowed\conditional\>
+#### Property Damaging Signage
 Dye Color: Blue
 Glowing: Yes
 Information Type: Property
@@ -84,7 +84,7 @@ Text:
 - GOOD TO GO
 - public property
 - enter at will
-#### Governmental Property Signage
+#### Restricted Property Signage
 Dye Color: Yellow
 Glowing: Yes
 Information Type: Property
@@ -93,6 +93,15 @@ Text
 - no trespassing
 - authorized
 - personnel only
+#### Provisioned Property Signage
+Dye Color: Yellow
+Glowing: Yes
+Information Type: Property
+Text
+- GOOD TO GO
+- provisioned
+- property
+- enter at will
 #### Shared Private Property Signage
 Dye Color: Orange
 Glowing: Yes
@@ -101,7 +110,16 @@ Text
 - WARNING
 - private property
 - only enter if
-- permissed
+- permitted
+#### Sub-Leased Property Signage
+Dye Color: Orange
+Glowing: Yes
+Information Type: Property
+Text
+- WARNING
+- sub-leased property
+- only enter if
+- sub-leaser
 #### Private Property Signage
 Dye color: Red
 Glowing: Yes
@@ -118,13 +136,13 @@ Text:
 - GOOD TO GO
 - private property
 - enter at will
-#### (Shared) Private Property Under Construction Signage
-Dye Color: Orange
+#### Property Under Construction Signage
+Dye Color: Brown
 Glowing: Yes
 Information Type: Property
 Text:
 - WARNING
-- private property
+- property
 - under
 - construction
 #### Unowned Property Signage
@@ -137,7 +155,7 @@ Text:
 - please see
 - usage rules
 #### Owned Property Signage
-Dye Color: Yellow
+Dye Color: Orange
 Glowing: Yes
 Information Type: Property
 Text: 
@@ -180,7 +198,7 @@ Unbound in this case means that there is no current meaning for the color
 ==Orange: no trespassing, some [[Citizen|Citizens]] allowed== 
 ==Yellow: entry allowed==
 Green: unbound
-==Lime: non-legally enforceable rule==
+==Lime: property enforceable rule==
 Cyan: unbound
 Light Blue: unbound
 ==Blue: additional information==
@@ -191,7 +209,7 @@ White: unbound, typically used for locational names
 Light Gray: unbound
 Gray: unbound
 Black: unbound, typically used for locational names
-Brown: unbound
+==Brown: important notices==
 
 Generally speaking, regarding information type:
 Red: property
