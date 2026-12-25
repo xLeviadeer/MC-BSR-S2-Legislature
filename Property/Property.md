@@ -12,7 +12,7 @@ All [[Land]] which isn’t exactly rectangular must be either:
 - Subdivided into smaller rectangles. 
 Information about what  **Abstractly Shaped Property** means when it comes to [[Property]] size can be found in [[#Property Metric]].
 #### Property Verticality
-**Property** only includes [[Land]] which is [[Landarea#Surface Landarea|Surface Landarea]] unless a [[Subsurface Land Provisions|Subsurface Land Provision]] has been allocated.
+**Property** only includes [[Land]] which is [[Landarea#Surface Landarea|Surface Landarea]] unless a [[Subsurface Land Provisions|Subsurface Land Provision]] has been allocated. A [[City]] may have additional rules about **Property** verticality.
 
 ---
 ## Property Metric
@@ -45,29 +45,39 @@ A **Massive Property** is a **Property** with a [[#Property Metric]] of *more th
 ---
 ## Public Property
 **Public Property** is a type of [[Land#Hard Land|Hard Land]] which is owned by the [[Government]] which all [[Citizen|Citizens]] are allowed to enter.
-All [[Land#Hard Land|Hard Land]] which is not **Private Property** or **Shared Private Property** is **Public Property**. 
+All [[Land#Hard Land|Hard Land]] which is not any other **Property** type (**Private Property**, **Shared Private Property**, **Public Property**, **Restricted Property**, etc.). 
+## Restricted Property
+**Restricted Property** is a type of [[Land#Hard Land|Hard Land]] which is owned by the [[Government]] which only select [[Government|governmentally]] provisioned individuals (by an [[Elected Officials#Elected Official|Elected Official]]) & can enter [[Elected Officials#Elected Official|Elected Official]]. 
+## Provisioned Property
+**Provisioned Property** is property provisioned to an individual [[Property Owner]] or group of [[Property Owner|Property Owners]] by the [[Government]] [[Taxes|Tax]] free. With no exceptions, a **Provisioned Property** must be agreed on via [[Governmental Meetings|Governmental Meeting]] to be granted. **Provisioned Property** may also be revoked by the [[Government]] via a [[Governmental Meetings|Governmental Meeting]]. Where the [[Property Owner]]⧼s⧽ is/are given a 10 [[Taxes#Tax Period|Tax Period]] notice of the revocation.
 
 ---
 ## Shared Private Property
-**Shared Private Property** is a type of [[Land#Hard Land|Hard Land]] which is owned by a singular individual, [[Property Owner]], which only this individual along with a select group of other individuals are allowed to enter unless one of the following circumstances is met:
+**Shared Private Property** is a type of [[Land#Hard Land|Hard Land]] which is owned by a singular individual, [[Property Owner]], which only this individual along with a select group of other individuals are allowed to enter under one of the following circumstances only:
+- The [[Property Owner]] gives contractual permission for a specific individual to enter or [[Government#Request for or Issuing of a Primary Residence|reside]] in their **Property**.
 - The [[Property Owner]] gives verbal or written permission for a specific or group of [[Citizen|Citizens]] to enter their **Shared Private Property** for each case that someone wishes to enter other than the [[Property Owner]]. This rule doesn't go into effect if the [[Property Owner]] has a [[Citizen]] currently constructing something on their **Shared Private Property**.
-- The [[Property Owner]] or other [[Citizen|Citizens]] residing in the **Shared Private Property** have disobeyed [[Jurisdiction]], in which case [[Elected Officials]] or [[Citizen|Citizens]] provisioned by [[Elected Officials]] can enter the **Shared Private Property**.
+- The [[Property Owner]] or other [[Citizen|Citizens]] residing in the **Shared Private Property** have disobeyed [[Jurisdiction]], in which case [[Elected Officials]] or [[Citizen|Citizens]] provisioned by [[Elected Officials]] can enter the **Shared Private Property** given that entering the **Property** is required or most favorable to allowing the enterer to prosecute of the [[Crime|Criminal]].
+## Sub-Leased Property
+A **Sub-Leased Property** is a portion of a [[#Shared Private Property]] which is contracted out as a [[#Private Property]] to a single or group of owners by the [[Property Owner]]. The [[Property Owner]] owner must abide by the following:
+- the [[Property Owner]] must follow entry rules for the **Sub-Leased Property** as if it were a [[#Private Property]].
+- the [[Property Owner]] must contractually outline what portions of the **Property** can and cannot be modified else full modification rights are assumed given that it does not warrant fees to the [[Property Owner]] such as [[Purchasing Land#Land Anti-Mutilation Incentive|Land Mutilation]].
+- a signed contract must exit for the sub-lease to continue.
 
 ---
 ## Private Property
 **Private Property** is a type of [[Land#Hard Land|Hard Land]] which is owned by a singular individual, [[Property Owner]], which only this individual is allowed to enter unless one of the following circumstances is met:
 - The [[Property Owner]] gives verbal or written permission for a specific or group of [[Citizen|Citizens]] to enter their **Private Property** for each case that someone wishes to enter other than the [[Property Owner]]. This rule doesn't go into effect if the [[Property Owner]] has a [[Citizen]] currently constructing something on their **Private Property**.
-- The [[Property Owner]] has disobeyed [[Jurisdiction]], in which case [[Elected Officials]] or [[Citizen|Citizens]] provisioned by [[Elected Officials]] can enter the **Private Property**.
+- The [[Property Owner]] has disobeyed [[Jurisdiction]], in which case [[Elected Officials]] or [[Citizen|Citizens]] provisioned by [[Elected Officials]] can enter the **Private Property** given that entering the **Property** is required or most favorable to allowing the enterer to prosecute of the [[Crime|Criminal]].
 
 ---
 ## Publicized (Portions of) Private Property
 A **Publicized (Portion of) Private Property** is a (portion of a) [[#Private Property]] which is open to the public as if it were [[#Public Property]]. This (portion) of **Property** follows all [[#Public Property]] rules and [[Jurisdiction#Public Property Jurisdiction|jurisdiction]].
-More information about the scope of [[Jurisdiction#Publicized Private Property|Publicized Private Property]] can be found here [[Jurisdiction#Publicized Private Property]].
+More information about the scope of [[Jurisdiction#Publicized Private Property|Publicized Private Property]] can be found in [[Jurisdiction#Publicized Private Property|Publicized Private Property Jurisdiction]].
 
 ---
 ## Unowned Property
 **Unowned Property** is a type of [[Land#Soft Land|Soft Land]] which is owned by the [[Government]] which all [[Citizen|Citizens]] are allowed to enter.
-All [[Land#Soft Land|Soft Land]] which is not [[#Owned Property]] is *not* **Unowned Property**. **Unowned Property** is typically property that has specific rules about how it should be used, imposed by the [[Government]].
+All [[Land#Soft Land|Soft Land]] which is not a different **Property** type is *not* **Unowned Property**. **Unowned Property** is typically property that has specific rules about how it should be used, imposed by the [[Government]].
 Tunnels and other buildings constructed by the [[Government]] in the Nether are considered **Unowned Property**. Other portions of the Nether are considered [[Land#Free Land|Free Land]].
 
 ---
